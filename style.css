@@ -1,0 +1,57 @@
+.gridcontainer{
+    border: 1px; border-style: none;
+    display: grid;
+    padding: 10px;
+    min-height: 500px;
+    grid-template-columns:500px 1fr 500px;
+    grid-template-rows: 60px 1fr 60px;
+}
+.griditem{
+    border: 2px solid black ;
+    border-style: none;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: x-large;
+}
+.header{
+    background-color: paleturquoise;
+    grid-column: 1 / span 3;
+    grid-row: 1/2;
+    display: inline-block;
+      white-space: nowrap;
+      animation: moveText 10s linear infinite;
+      position: relative;
+        
+    }
+    
+
+.navbar{
+    background-color: rosybrown;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.content{
+    background-color: pink;
+    grid-column: 2/3;
+     grid-row: 2/3;
+}
+.sidebar{
+    background-color: rgb(38, 77, 77);
+    grid-column: 3/4;
+     grid-row: 2/3;
+}
+
+.footer{
+    background-color: rgb(85, 73, 97);
+grid-column: 1/span 3;
+grid-row: 3/4;
+}
+
+.image {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+     width: 400px;
+     height: 400px;
+}
